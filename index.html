@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -13,7 +12,6 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.2/css/all.min.css">
 
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="responsive-style.css">
 </head>
 
 <body>
@@ -21,9 +19,7 @@
   <header>
     <nav class="navbar navbar-expand-lg navigation-wrap">
       <div class="container">
-        <a class="navbar-brand" href="#">
-          <img src="images/logo (1).png" alt="Feastify logo" />
-        </a>
+        <a class="navbar-brand feastify-brand" href="#home" aria-label="Feastify home">Feastify<span>.</span></a>
 
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
           <i class="fas fa-stream navbar-toggler-icon"></i>
@@ -61,8 +57,8 @@
               </a>
             </li>
 
-            <li>
-              <button class="main-btn">Contact Us</button>
+            <li class="nav-item">
+              <a class="main-btn nav-contact-btn" href="#contact-us">Contact Us</a>
             </li>
 
           </ul>
@@ -84,6 +80,7 @@
               From delicious burgers to tasty vegetarian dishes, we bring
               the best flavors straight to your table.
             </p>
+            
 
             <a href="#explore-food" class="main-btn mt-4">
     Order Now <i class="fas fa-shopping-basket ps-3"></i>
@@ -176,116 +173,11 @@
                 </div>
             </div>
 
-            <div class="row pt-5">
+            <div class="row pt-5" id="menu-list">
 
-                <div class="col-lg-4 col-md-6 mb-5">
-                    <div class="card">
-                        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800" class="img-fluid" alt="Cheese Burger">
-                        <div class="p-4">
-                            <h4>Classic Cheese Burger</h4>
-                            <p>Time: 15 - 20 Minutes | Serves: 1</p>
-                            <span>₹120 <del>₹180</del></span>
-                            <button class="mt-4 main-btn add-to-cart-btn" type="button" data-name="Classic Cheese Burger" data-price="120"><i class="fas fa-cart-plus me-2"></i>Add to Cart</button>
-                        </div>
-                    </div>
+                <div class="col-12 text-center menu-loading">
+                    <p>Loading delicious food...</p>
                 </div>
-
-                <div class="col-lg-4 col-md-6 mb-5">
-                    <div class="card">
-                        <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=800" class="img-fluid" alt="Margherita Pizza">
-                        <div class="p-4">
-                            <h4>Margherita Pizza</h4>
-                            <p>Time: 20 - 25 Minutes | Serves: 1</p>
-                            <span>₹199 <del>₹250</del></span>
-                            <button class="mt-4 main-btn add-to-cart-btn" type="button" data-name="Margherita Pizza" data-price="199"><i class="fas fa-cart-plus me-2"></i>Add to Cart</button>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-lg-4 col-md-6 mb-5">
-                    <div class="card">
-                        <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=800" class="img-fluid" alt="Italian Pasta">
-                        <div class="p-4">
-                            <h4>Italian White Sauce Pasta</h4>
-                            <p>Time: 20 - 25 Minutes | Serves: 1</p>
-                            <span>₹180 <del>₹230</del></span>
-                            <button class="mt-4 main-btn add-to-cart-btn" type="button" data-name="Italian White Sauce Pasta" data-price="180"><i class="fas fa-cart-plus me-2"></i>Add to Cart</button>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-lg-4 col-md-6 mb-5">
-                    <div class="card">
-                       <img src="https://images.unsplash.com/photo-1625944525533-473f1a3d54e7?w=800" class="img-fluid" alt="Chicken Biryani">
-                        <div class="p-4">
-                            <h4>Special Chicken Biryani</h4>
-                            <p>Time: 30 - 35 Minutes | Serves: 1</p>
-                            <span>₹220 <del>₹280</del></span>
-                            <button class="mt-4 main-btn add-to-cart-btn" type="button" data-name="Special Chicken Biryani" data-price="220"><i class="fas fa-cart-plus me-2"></i>Add to Cart</button>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-lg-4 col-md-6 mb-5">
-                    <div class="card">
-                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=800" class="img-fluid" alt="Fresh Vegetable Salad">
-                        <div class="p-4">
-                            <h4>Fresh Vegetable Salad</h4>
-                            <p>Time: 10 - 15 Minutes | Serves: 1</p>
-                            <span>₹100 <del>₹140</del></span>
-                            <button class="mt-4 main-btn add-to-cart-btn" type="button" data-name="Fresh Vegetable Salad" data-price="100"><i class="fas fa-cart-plus me-2"></i>Add to Cart</button>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-lg-4 col-md-6 mb-5">
-                    <div class="card">
-                        <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=800" class="img-fluid" alt="Fresh Sandwich">
-                        <div class="p-4">
-                            <h4>Grilled Cheese Sandwich</h4>
-                            <p>Time: 10 - 15 Minutes | Serves: 1</p>
-                            <span>₹90 <del>₹130</del></span>
-                            <button class="mt-4 main-btn add-to-cart-btn" type="button" data-name="Grilled Cheese Sandwich" data-price="90"><i class="fas fa-cart-plus me-2"></i>Add to Cart</button>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-lg-4 col-md-6 mb-5">
-                    <div class="card">
-                        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=800" class="img-fluid" alt="Chocolate Cake">
-                        <div class="p-4">
-                            <h4>Chocolate Cream Cake</h4>
-                            <p>Time: 5 - 10 Minutes | Serves: 1</p>
-                            <span>₹150 <del>₹200</del></span>
-                            <button class="mt-4 main-btn add-to-cart-btn" type="button" data-name="Chocolate Cream Cake" data-price="150"><i class="fas fa-cart-plus me-2"></i>Add to Cart</button>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-lg-4 col-md-6 mb-5">
-                    <div class="card">
-                        <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=800" class="img-fluid" alt="Strawberry Dessert">
-                        <div class="p-4">
-                            <h4>Strawberry Dessert</h4>
-                            <p>Time: 5 - 10 Minutes | Serves: 1</p>
-                            <span>₹130 <del>₹170</del></span>
-                            <button class="mt-4 main-btn add-to-cart-btn" type="button" data-name="Strawberry Dessert" data-price="130"><i class="fas fa-cart-plus me-2"></i>Add to Cart</button>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-lg-4 col-md-6 mb-5">
-                    <div class="card">
-                        <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=800" class="img-fluid" alt="Donuts">
-                        <div class="p-4">
-                            <h4>Chocolate Donuts</h4>
-                            <p>Time: 5 - 10 Minutes | Serves: 2</p>
-                            <span>₹110 <del>₹150</del></span>
-                            <button class="mt-4 main-btn add-to-cart-btn" type="button" data-name="Chocolate Donuts" data-price="110"><i class="fas fa-cart-plus me-2"></i>Add to Cart</button>
-                        </div>
-                    </div>
-                </div>
-
             </div>
         </div>
     </div>
@@ -538,6 +430,46 @@
             <img src="./images/app/phones.png" class="img-fluid" alt="Feastify mobile app" />
           </div>
 
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="contact-us" class="contact-section wrapper">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-6 text-center">
+          <h2>Contact Us</h2>
+          <p class="contact-intro">Have a question, suggestion, or feedback? Send us a message. We'd love to hear from you.</p>
+        </div>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <form id="contact-form" class="contact-form">
+            <div class="row">
+              <div class="col-md-6 mb-3">
+                <label for="contact-name">Your name</label>
+                <input id="contact-name" name="name" class="form-control" type="text" placeholder="Enter your name" maxlength="100" required>
+              </div>
+              <div class="col-md-6 mb-3">
+                <label for="contact-email">Email address</label>
+                <input id="contact-email" name="email" class="form-control" type="email" placeholder="Enter your email" maxlength="150" required>
+              </div>
+              <div class="col-12 mb-3">
+                <label for="contact-subject">Subject</label>
+                <input id="contact-subject" name="subject" class="form-control" type="text" placeholder="What is this about?" maxlength="150" required>
+              </div>
+              <div class="col-12 mb-3">
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" name="message" class="form-control" rows="5" placeholder="Write your message here..." maxlength="3000" required></textarea>
+              </div>
+              <div class="col-12 d-flex flex-wrap align-items-center gap-3">
+                <button class="main-btn" type="submit" id="contact-submit">Send Message <i class="fas fa-paper-plane ms-2"></i></button>
+                <span id="contact-feedback" role="status" aria-live="polite"></span>
+              </div>
+            </div>
+          </form>
         </div>
       </div>
     </div>
